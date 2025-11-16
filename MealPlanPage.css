@@ -1,0 +1,188 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9fafb;
+    background-image: url(D:\nutrigen\nutrigen\src\pages\images\nutrition7.jpg);
+    color: #333;
+}
+
+.meal-plan-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+     background-color: #ffffff;
+   
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.preferences-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.form-input {
+    padding: 0.75rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+
+.generate-button {
+    padding: 0.75rem 2rem;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.generate-button:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+}
+
+.meal-plan-results {
+    margin-top: 2rem;
+    animation: fadeInUp 0.5s ease-in-out;
+}
+
+.results-title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.meal-plan-content {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-heading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.sub-heading {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.paragraph {
+    font-size: 1rem;
+    color: #4a5568;
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+}
+
+.list-item {
+    font-size: 1rem;
+    color: #4a5568;
+    margin-bottom: 0.5rem;
+    margin-left: 1.5rem;
+    list-style-type: disc;
+    line-height: 1.6;
+}
+.form-input {
+    padding: 0.75rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.bold-text {
+  display: block;
+  color: #2c3e50;
+  font-weight: 600;
+  margin: 0.75rem 0;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 1.5rem 0;
+}
+
+.meal-plan-content h2 {
+  color: #27ae60;
+  font-size: 1.6rem;
+  margin-top: 1.5rem;
+  border-left: 4px solid #27ae60;
+  padding-left: 0.75rem;
+}
+
+.meal-plan-content h3 {
+  color: #3498db;
+  font-size: 1.3rem;
+  margin-top: 1.25rem;
+}
+
+.meal-plan-content ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.meal-plan-content p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
